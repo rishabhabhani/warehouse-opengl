@@ -1,0 +1,141 @@
+# ============================================================
+# Visual Studio
+# ============================================================
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio generated database/cache files
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.sdf
+
+
+# ============================================================
+# Build Output
+# ============================================================
+
+Debug/
+Release/
+x64/
+x86/
+
+[Bb]in/
+[Oo]bj/
+
+# CMake/build directories, if used later
+build/
+out/
+
+
+# ============================================================
+# Compiled Files
+# ============================================================
+
+*.obj
+*.o
+
+*.exe
+*.dll
+*.lib
+*.exp
+
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+
+*.tlog
+*.lastbuildstate
+
+
+# ============================================================
+# Precompiled Headers
+# ============================================================
+
+*.pch
+
+
+# ============================================================
+# Logs / Temporary Files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+*.cache
+
+*.bak
+*.old
+
+~$*
+*~
+
+
+# ============================================================
+# OS Generated Files
+# ============================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# ============================================================
+# Visual Studio Code — if used occasionally
+# ============================================================
+
+.vscode/
+
+# Uncomment if you eventually want to commit shared VS Code
+# configuration.
+#
+# .vscode/*
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
+# !.vscode/extensions.json
+
+
+# ============================================================
+# vcpkg
+# ============================================================
+
+# If using manifest-mode vcpkg, commit vcpkg.json but not the
+# locally installed dependency tree.
+
+vcpkg_installed/
+
+
+# ============================================================
+# RenderDoc
+# ============================================================
+
+*.rdc
+
+
+# ============================================================
+# Profiling / Debug Artifacts
+# ============================================================
+
+*.trace
+*.prof
+*.vsp
+*.vspx
+
+
+# ============================================================
+# Project-specific generated files
+# ============================================================
+
+screenshots/debug/
+captures/
